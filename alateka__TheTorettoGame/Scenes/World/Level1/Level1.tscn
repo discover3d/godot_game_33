@@ -1,0 +1,30 @@
+[gd_scene load_steps=8 format=3 uid="uid://dgnkfx6ml5ox6"]
+
+[ext_resource type="Script" path="res://Scenes/World/Level1/Level1.gd" id="1_4u1p3"]
+[ext_resource type="PackedScene" uid="uid://rl0uhpays1q" path="res://Scenes/Player/Player.tscn" id="2_0dyw2"]
+[ext_resource type="Script" path="res://Scenes/Player/Player.gd" id="3_4qpvk"]
+[ext_resource type="PackedScene" uid="uid://chhvswm86grom" path="res://Scenes/World/Level1/TorettoHouse.tscn" id="4_m1tht"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ciquu"]
+
+[sub_resource type="Sky" id="Sky_146yh"]
+sky_material = SubResource("ProceduralSkyMaterial_ciquu")
+process_mode = 1
+
+[sub_resource type="Environment" id="Environment_ypgcm"]
+background_mode = 2
+background_color = Color(0, 0, 0.666667, 1)
+sky = SubResource("Sky_146yh")
+
+[node name="Level1" type="Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 163.54, 0, 237.39)
+script = ExtResource("1_4u1p3")
+
+[node name="Player" parent="." instance=ExtResource("2_0dyw2")]
+transform = Transform3D(0.664644, 0, 0.74716, 0, 1, 0, -0.74716, 0, 0.664644, -163.08, 0.397753, -213.468)
+script = ExtResource("3_4qpvk")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_ypgcm")
+
+[node name="TorettoHouse" parent="." instance=ExtResource("4_m1tht")]

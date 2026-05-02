@@ -1,0 +1,110 @@
+[gd_scene load_steps=18 format=3 uid="uid://chhvswm86grom"]
+
+[ext_resource type="PackedScene" uid="uid://mr2uudliuyvi" path="res://Assets/Models/Level1/TorettoHouse/Sofa.tscn" id="2_4mx2m"]
+[ext_resource type="PackedScene" uid="uid://dp35axbhyk8la" path="res://Assets/Models/Level1/TorettoHouse/Table.tscn" id="3_qs1fg"]
+[ext_resource type="PackedScene" uid="uid://oy634eaim71y" path="res://Assets/Models/Level1/TorettoHouse/Seat.tscn" id="4_m8go4"]
+[ext_resource type="PackedScene" uid="uid://b7sobygewmfmy" path="res://Assets/Models/Level1/TorettoHouse/Television.glb" id="5_mjnxq"]
+[ext_resource type="PackedScene" uid="uid://dp481q0jytw6u" path="res://Assets/Models/Level1/TorettoHouse/Board.glb" id="6_aswx6"]
+[ext_resource type="PackedScene" uid="uid://c1b5fpq2in8ph" path="res://Assets/Models/Level1/TorettoHouse/Food.glb" id="7_4eulu"]
+[ext_resource type="PackedScene" uid="uid://dobnxb7q0wl3l" path="res://Assets/Models/Level1/TorettoHouse/WoodenTable.tscn" id="8_gwjyn"]
+[ext_resource type="PackedScene" uid="uid://bkjgbd6a8xs4c" path="res://Assets/Models/Level1/TorettoHouse/ModernLamp.tscn" id="9_d0gf3"]
+[ext_resource type="Texture2D" uid="uid://8n2qk4k583pi" path="res://Assets/Models/Level1/TorettoHouse/wood_cabinet_worn_long_diff_4k.jpg" id="10_kbm1a"]
+[ext_resource type="PackedScene" uid="uid://cyvdveqv0umpx" path="res://Assets/Models/Level1/TorettoHouse/DeskLamp.tscn" id="10_tx7b1"]
+[ext_resource type="Texture2D" uid="uid://bjsv62bqje4kk" path="res://Assets/Models/Level1/TorettoHouse/wood_cabinet_worn_long_nor_gl_4k.jpg" id="11_nn1l6"]
+[ext_resource type="Texture2D" uid="uid://b1k4pax22a2pd" path="res://Assets/Models/Level1/TorettoHouse/wood_cabinet_worn_long_rough_4k.jpg" id="12_4wupv"]
+[ext_resource type="Texture2D" uid="uid://cm2gbokb16xto" path="res://Assets/Models/Level1/TorettoHouse/oak_veneer_01_diff_4k.jpg" id="13_xpeue"]
+[ext_resource type="Texture2D" uid="uid://b6moxd21578le" path="res://Assets/Models/Level1/TorettoHouse/oak_veneer_01_nor_gl_4k.jpg" id="14_ubvk1"]
+[ext_resource type="Texture2D" uid="uid://dvinjwpg27gcb" path="res://Assets/Models/Level1/TorettoHouse/oak_veneer_01_rough_4k.jpg" id="15_1ow6x"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jopad"]
+albedo_texture = ExtResource("10_kbm1a")
+roughness = 0.7
+roughness_texture = ExtResource("12_4wupv")
+normal_enabled = true
+normal_scale = 1.13
+normal_texture = ExtResource("11_nn1l6")
+anisotropy = 0.5
+ao_light_affect = 0.19
+ao_on_uv2 = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4bl2u"]
+albedo_texture = ExtResource("13_xpeue")
+roughness = 0.51
+roughness_texture = ExtResource("15_1ow6x")
+normal_enabled = true
+normal_scale = 1.85
+normal_texture = ExtResource("14_ubvk1")
+
+[node name="TorettoHouse" type="Node3D"]
+
+[node name="Sofa" parent="." instance=ExtResource("2_4mx2m")]
+transform = Transform3D(1.4493, 0, -0.0316512, 0, 1.52022, 0, 0.0273727, 0, 1.67584, -169.222, -1, -220.166)
+
+[node name="Table" parent="." instance=ExtResource("3_qs1fg")]
+transform = Transform3D(1.38034, 0, 0, 0, 1.33299, 0, 0, 0, 1.36414, -159.8, -1, -220.036)
+
+[node name="Seat" parent="." instance=ExtResource("4_m8go4")]
+transform = Transform3D(3.03532, 0, 0, 0, 1.84962, 0, 0, 0, 2.93167, -161.452, -0.910169, -220.092)
+
+[node name="Seat2" parent="." instance=ExtResource("4_m8go4")]
+transform = Transform3D(3.03532, 0, 0, 0, 1.84962, 0, 0, 0, 2.93167, -158.116, -0.910169, -220.092)
+
+[node name="Television" parent="." instance=ExtResource("5_mjnxq")]
+transform = Transform3D(-0.97581, 0, 0.21862, 0, 1, 0, -0.21862, 0, -0.97581, -170.482, 0.156383, -212.858)
+
+[node name="Board" parent="." instance=ExtResource("6_aswx6")]
+transform = Transform3D(1.87429, 0, -1.02109, 0, 1, 0, 1.12072, 0, 1.70767, -159.746, 0.33088, -219.724)
+
+[node name="Food" parent="." instance=ExtResource("7_4eulu")]
+transform = Transform3D(4.70506, 0, -3.54425, 0, 3.80591, 0, 2.20161, 0, 7.57442, -159.777, 0.353021, -219.725)
+
+[node name="WoodenTable" parent="." instance=ExtResource("8_gwjyn")]
+transform = Transform3D(-1.73752, 0, -0.0186386, 0, 1.43213, 0, 0.0185294, 0, -1.74775, -170.165, -1, -212.838)
+
+[node name="ModernLamp" parent="." instance=ExtResource("9_d0gf3")]
+transform = Transform3D(2.21168, 0, 0, 0, 1, 0, 0, 0, 2.25664, -166.54, 2.66525, -215.582)
+
+[node name="ModernLamp2" parent="." instance=ExtResource("9_d0gf3")]
+transform = Transform3D(2.21168, 0, 0, 0, 1, 0, 0, 0, 2.25664, -158.905, 2.65026, -215.511)
+
+[node name="DeskLamp" parent="." instance=ExtResource("10_tx7b1")]
+transform = Transform3D(0.891181, 0, 0.453648, 0, 1, 0, -0.453648, 0, 0.891181, -169.374, 0.196544, -213.255)
+
+[node name="DeskLamp2" parent="." instance=ExtResource("10_tx7b1")]
+transform = Transform3D(-0.780878, 0, 0.624684, 0, 1, 0, -0.624684, 0, -0.780878, -159.483, 0.383567, -220.393)
+
+[node name="Box4" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, -164.474, 1.21561, -221.134)
+use_collision = true
+size = Vector3(14.1172, 0.180664, 5.32707)
+material = SubResource("StandardMaterial3D_jopad")
+
+[node name="Box5" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, -164.493, 1.23709, -211.948)
+use_collision = true
+size = Vector3(14.1443, 0.180664, 5.37004)
+material = SubResource("StandardMaterial3D_jopad")
+
+[node name="Box6" type="CSGBox3D" parent="."]
+transform = Transform3D(-4.37114e-08, 1, -4.37114e-08, 0, -4.37114e-08, -1, -1, -4.37114e-08, 1.91069e-15, -171.409, 1.24978, -216.66)
+use_collision = true
+size = Vector3(9.40125, 0.180664, 5.39543)
+material = SubResource("StandardMaterial3D_jopad")
+
+[node name="Box7" type="CSGBox3D" parent="."]
+transform = Transform3D(-4.37114e-08, 1, -4.37114e-08, 0, -4.37114e-08, -1, -1, -4.37114e-08, 1.91069e-15, -157.523, 1.24173, -216.66)
+use_collision = true
+size = Vector3(9.40125, 0.180664, 5.37932)
+material = SubResource("StandardMaterial3D_jopad")
+
+[node name="Box" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -164.5, -1.05727, -216.677)
+use_collision = true
+size = Vector3(14.1406, 0.255798, 9.10638)
+material = SubResource("StandardMaterial3D_4bl2u")
+
+[node name="Box2" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -164.5, 3.95473, -216.677)
+use_collision = true
+size = Vector3(14.1406, 0.255798, 9.10638)
+material = SubResource("StandardMaterial3D_4bl2u")

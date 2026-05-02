@@ -1,0 +1,53 @@
+[gd_scene load_steps=8 format=3 uid="uid://jovfag8qd4kl"]
+
+[ext_resource type="PackedScene" uid="uid://dtdyc45tc6b3m" path="res://Assets/Models/Level1/TorettoHouse/ToretoHouse.glb" id="1_fo2gn"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_wialx"]
+points = PackedVector3Array(4.73943, 2.46125, 0.254645, 4.73943, 2.46125, -0.254645, -4.73943, 2.46125, 0.254645, 4.73943, -2.46125, 0.254645, 4.73943, -2.46125, -0.254645, -4.73943, 2.46125, -0.254645, -4.73943, -2.46125, 0.254645, -4.73943, -2.46125, -0.254645)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_obgne"]
+points = PackedVector3Array(4.73943, 2.46125, 0.254645, 4.73943, 2.46125, -0.254645, -4.73943, 2.46125, 0.254645, 4.73943, -2.46125, 0.254645, 4.73943, -2.46125, -0.254645, -4.73943, 2.46125, -0.254645, -4.73943, -2.46125, 0.254645, -4.73943, -2.46125, -0.254645)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_4q3tm"]
+points = PackedVector3Array(4.73943, 2.46125, 0.254645, 4.73943, 2.46125, -0.254645, -4.73943, 2.46125, 0.254645, 4.73943, -2.46125, 0.254645, 4.73943, -2.46125, -0.254645, -4.73943, 2.46125, -0.254645, -4.73943, -2.46125, 0.254645, -4.73943, -2.46125, -0.254645)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_q7gex"]
+points = PackedVector3Array(4.73943, 2.46125, 0.254645, 4.73943, 2.46125, -0.254645, -4.73943, 2.46125, 0.254645, 4.73943, -2.46125, 0.254645, 4.73943, -2.46125, -0.254645, -4.73943, 2.46125, -0.254645, -4.73943, -2.46125, 0.254645, -4.73943, -2.46125, -0.254645)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_x0m1a"]
+points = PackedVector3Array(4.73943, 2.46125, 0.254645, 4.73943, 2.46125, -0.254645, -4.73943, 2.46125, 0.254645, 4.73943, -2.46125, 0.254645, 4.73943, -2.46125, -0.254645, -4.73943, 2.46125, -0.254645, -4.73943, -2.46125, 0.254645, -4.73943, -2.46125, -0.254645)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_1sbwv"]
+points = PackedVector3Array(4.73943, 2.46125, 0.254645, 4.73943, 2.46125, -0.254645, -4.73943, 2.46125, 0.254645, 4.73943, -2.46125, 0.254645, 4.73943, -2.46125, -0.254645, -4.73943, 2.46125, -0.254645, -4.73943, -2.46125, 0.254645, -4.73943, -2.46125, -0.254645)
+
+[node name="ToretoHouse" instance=ExtResource("1_fo2gn")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Cube_004" index="0"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube_004/StaticBody3D" index="0"]
+shape = SubResource("ConvexPolygonShape3D_wialx")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Cube_005" index="0"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube_005/StaticBody3D" index="0"]
+shape = SubResource("ConvexPolygonShape3D_obgne")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Cube_006" index="0"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube_006/StaticBody3D" index="0"]
+shape = SubResource("ConvexPolygonShape3D_4q3tm")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Cube_001" index="0"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube_001/StaticBody3D" index="0"]
+shape = SubResource("ConvexPolygonShape3D_q7gex")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Cube_002" index="0"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube_002/StaticBody3D" index="0"]
+shape = SubResource("ConvexPolygonShape3D_x0m1a")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Cube_003" index="0"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube_003/StaticBody3D" index="0"]
+shape = SubResource("ConvexPolygonShape3D_1sbwv")

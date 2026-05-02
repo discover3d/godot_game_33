@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3 uid="uid://cyvdveqv0umpx"]
+
+[ext_resource type="PackedScene" uid="uid://cqv8xqcnaubpk" path="res://Assets/Models/Level1/TorettoHouse/DeskLamp.glb" id="1_5wq8l"]
+
+[node name="DeskLamp" instance=ExtResource("1_5wq8l")]
+
+[node name="geo_lamp-head" parent="rig_lamp/Skeleton3D" index="0"]
+transform = Transform3D(1, 0, 0, 0, 0.350649, -0.936507, 0, 0.936507, 0.350649, 0, 0.303322, -0.723091)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." index="19"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.667412, -0.204202)
+shadow_enabled = true

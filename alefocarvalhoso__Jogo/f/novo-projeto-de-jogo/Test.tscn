@@ -1,0 +1,176 @@
+[gd_scene load_steps=36 format=3 uid="uid://d4a8sdwc2d774"]
+
+[ext_resource type="Script" path="res://Player.gd" id="1_3n1cm"]
+[ext_resource type="Texture2D" uid="uid://dgl2ufinjdtmt" path="res://Assets/Textures/AlexSprites/l0_sprite_01.png" id="2_8c4yp"]
+[ext_resource type="Texture2D" uid="uid://csmb6rlu3fm7y" path="res://Assets/Textures/AlexSprites/l0_sprite_02.png" id="3_r15j0"]
+[ext_resource type="Texture2D" uid="uid://cx407mjwywskd" path="res://Assets/Textures/AlexSprites/l0_sprite_03.png" id="4_k4r60"]
+[ext_resource type="Texture2D" uid="uid://cio8mw0l18iuf" path="res://Assets/Textures/AlexSprites/l0_sprite_04.png" id="5_o42i4"]
+[ext_resource type="Texture2D" uid="uid://b0t67qq7c6dcm" path="res://Assets/Textures/AlexSprites/l0_sprite_05.png" id="6_n3dut"]
+[ext_resource type="Texture2D" uid="uid://b3nxk8oc3o41v" path="res://Assets/Textures/AlexSprites/l0_sprite_06.png" id="7_ep055"]
+[ext_resource type="Texture2D" uid="uid://bugsbitiarw12" path="res://Assets/Textures/AlexSprites/l0_sprite_07.png" id="8_gksme"]
+[ext_resource type="Texture2D" uid="uid://bngc2lqdcb5vr" path="res://Assets/Textures/AlexSprites/l0_sprite_08.png" id="9_op35f"]
+[ext_resource type="Texture2D" uid="uid://cxa12wf4c2ry4" path="res://Assets/Textures/AlexSprites/l0_sprite_25.png" id="10_g6x4i"]
+[ext_resource type="Texture2D" uid="uid://u15e0igg4x0d" path="res://Assets/Textures/AlexSprites/l0_sprite_26.png" id="11_752b1"]
+[ext_resource type="Texture2D" uid="uid://cnl35qbel6u2m" path="res://Assets/Textures/AlexSprites/l0_sprite_27.png" id="12_7qjjs"]
+[ext_resource type="Texture2D" uid="uid://cda7ab6sy7rnp" path="res://Assets/Textures/AlexSprites/l0_sprite_28.png" id="13_12cdn"]
+[ext_resource type="Texture2D" uid="uid://d0i0sabsh35ah" path="res://Assets/Textures/AlexSprites/l0_sprite_29.png" id="14_qkuth"]
+[ext_resource type="Texture2D" uid="uid://bw8gjts21frok" path="res://Assets/Textures/AlexSprites/l0_sprite_30.png" id="15_o13au"]
+[ext_resource type="Texture2D" uid="uid://nutkdr48fy53" path="res://Assets/Textures/AlexSprites/l0_sprite_31.png" id="16_smy4w"]
+[ext_resource type="Texture2D" uid="uid://bgyuptyv5bexl" path="res://Assets/Textures/AlexSprites/l0_sprite_32.png" id="17_n4tvy"]
+[ext_resource type="Texture2D" uid="uid://c7jcpy2kaxgmh" path="res://Assets/Textures/AlexSprites/l0_sprite_09.png" id="18_akmtq"]
+[ext_resource type="Texture2D" uid="uid://cdwjwq8kfmohg" path="res://Assets/Textures/AlexSprites/l0_sprite_10.png" id="19_dxkju"]
+[ext_resource type="Texture2D" uid="uid://bgnvc84b866jp" path="res://Assets/Textures/AlexSprites/l0_sprite_11.png" id="20_4bqki"]
+[ext_resource type="Texture2D" uid="uid://c5e7qwdg2vks2" path="res://Assets/Textures/AlexSprites/l0_sprite_12.png" id="21_g204i"]
+[ext_resource type="Texture2D" uid="uid://bua3863fnbfs7" path="res://Assets/Textures/AlexSprites/l0_sprite_13.png" id="22_f8a7i"]
+[ext_resource type="Texture2D" uid="uid://b3u5yrwcjuq8i" path="res://Assets/Textures/AlexSprites/l0_sprite_14.png" id="23_hwutp"]
+[ext_resource type="Texture2D" uid="uid://cgyn75bc5g4ia" path="res://Assets/Textures/AlexSprites/l0_sprite_15.png" id="24_1iek0"]
+[ext_resource type="Texture2D" uid="uid://d7i1m2nvjl5j" path="res://Assets/Textures/AlexSprites/l0_sprite_16.png" id="25_8eviy"]
+[ext_resource type="Texture2D" uid="uid://c5jcdgrvie22c" path="res://Assets/Textures/AlexSprites/l0_sprite_17.png" id="26_cq1ap"]
+[ext_resource type="Texture2D" uid="uid://baq7v4g033y6u" path="res://Assets/Textures/AlexSprites/l0_sprite_18.png" id="27_501k8"]
+[ext_resource type="Texture2D" uid="uid://dlc1nm4arebgd" path="res://Assets/Textures/AlexSprites/l0_sprite_19.png" id="28_s2lj5"]
+[ext_resource type="Texture2D" uid="uid://b6kehmjsn1oxg" path="res://Assets/Textures/AlexSprites/l0_sprite_20.png" id="29_2q0r4"]
+[ext_resource type="Texture2D" uid="uid://cco5vtxborons" path="res://Assets/Textures/AlexSprites/l0_sprite_21.png" id="30_qc06o"]
+[ext_resource type="Texture2D" uid="uid://b4et2cj3p5ba3" path="res://Assets/Textures/AlexSprites/l0_sprite_22.png" id="31_3w2lb"]
+[ext_resource type="Texture2D" uid="uid://1ixqjmgq6wy8" path="res://Assets/Textures/AlexSprites/l0_sprite_23.png" id="32_oeexi"]
+[ext_resource type="Texture2D" uid="uid://bhrog3akupl0n" path="res://Assets/Textures/AlexSprites/l0_sprite_24.png" id="33_cp3xe"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7n328"]
+size = Vector2(11.4482, 24.906)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_456y2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_8c4yp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_r15j0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_k4r60")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_o42i4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_n3dut")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ep055")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_gksme")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_op35f")
+}],
+"loop": true,
+"name": &"Baixo",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_g6x4i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_752b1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_7qjjs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_12cdn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_qkuth")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_o13au")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_smy4w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_n4tvy")
+}],
+"loop": true,
+"name": &"Cima",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_akmtq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_dxkju")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_4bqki")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_g204i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_f8a7i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_hwutp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_1iek0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_8eviy")
+}],
+"loop": true,
+"name": &"Direita",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("26_cq1ap")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_501k8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_s2lj5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_2q0r4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_qc06o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_3w2lb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_oeexi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_cp3xe")
+}],
+"loop": true,
+"name": &"Esquerda",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+position = Vector2(357, 208)
+scale = Vector2(3.69184, 3.877)
+script = ExtResource("1_3n1cm")
+metadata/_edit_vertical_guides_ = [-100.0]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D"]
+position = Vector2(0, 2.00855)
+shape = SubResource("RectangleShape2D_7n328")
+
+[node name="AlexAnims" type="AnimatedSprite2D" parent="CharacterBody2D"]
+sprite_frames = SubResource("SpriteFrames_456y2")
+animation = &"Baixo"
+frame = 6
+frame_progress = 0.936519
+speed_scale = 2.465

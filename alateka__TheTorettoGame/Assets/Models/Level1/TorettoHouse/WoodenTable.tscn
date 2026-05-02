@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://dobnxb7q0wl3l"]
+
+[ext_resource type="PackedScene" uid="uid://c3vx2dlo5vyea" path="res://Assets/Models/Level1/TorettoHouse/WoodenTable.glb" id="1_skje0"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_mlxr1"]
+points = PackedVector3Array(-0.658745, 0.830082, 0.258146, -0.658745, 0.830082, -0.258202, -0.658745, 0.809118, 0.258146, -0.650303, 0.0780029, 0.280799, 0.659536, 0.0780029, 0.280854, 0.668108, 0.83, 0.258146, -0.650303, 0.0780029, -0.280855, -0.658745, 0.809118, -0.258202, 0.668108, 0.83, -0.258202, 0.659536, 0.0780029, -0.280855, -0.650303, 0.0717464, 0.280799, 0.659536, 0.0717464, 0.280854, 0.668108, 0.809118, 0.258146, -0.650303, 0.0717464, -0.280855, 0.668108, 0.809118, -0.258202, 0.659536, 0.0717464, -0.280855, -0.619131, -5.96046e-08, 0.249624, 0.618884, -5.96046e-08, 0.249624, -0.619131, -5.96046e-08, -0.249679, 0.618884, -5.96046e-08, -0.249679)
+
+[node name="WoodenTable" instance=ExtResource("1_skje0")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="WoodenTable_03_body" index="0"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WoodenTable_03_body/StaticBody3D" index="0"]
+shape = SubResource("ConvexPolygonShape3D_mlxr1")

@@ -1,0 +1,41 @@
+[gd_scene load_steps=7 format=3 uid="uid://doo4j6ku1tbh1"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_lemik"]
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_xj7ht"]
+data = PackedVector3Array(-0.5, 0.5, 0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, -0.5, 0.5, 0.5, 0.5, -0.5, 0.5, -0.5, -0.5, 0.5, -0.5, 0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, -0.5, 0.5, 0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, -0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, 0.5, 0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, -0.5, -0.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_livlq"]
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_i0go5"]
+data = PackedVector3Array(-0.5, 0.5, 0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, -0.5, 0.5, 0.5, 0.5, -0.5, 0.5, -0.5, -0.5, 0.5, -0.5, 0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, -0.5, 0.5, 0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, -0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, 0.5, 0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, -0.5, -0.5)
+
+[sub_resource type="SphereMesh" id="SphereMesh_s3o15"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_h704k"]
+
+[node name="Node3DMeshLibraryDefault" type="Node3D"]
+
+[node name="MeshInstance3DWall" type="MeshInstance3D" parent="."]
+visible = false
+mesh = SubResource("BoxMesh_lemik")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3DWall"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3DWall/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_xj7ht")
+
+[node name="MeshInstance3DFloor" type="MeshInstance3D" parent="."]
+visible = false
+mesh = SubResource("BoxMesh_livlq")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3DFloor"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3DFloor/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_i0go5")
+
+[node name="MeshInstance3DPellet" type="MeshInstance3D" parent="."]
+mesh = SubResource("SphereMesh_s3o15")
+
+[node name="MeshInstance3DPowerPellet" type="MeshInstance3D" parent="."]
+mesh = SubResource("SphereMesh_h704k")

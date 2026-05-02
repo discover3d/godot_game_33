@@ -1,0 +1,49 @@
+[gd_scene load_steps=9 format=3 uid="uid://cjvjvtryabpfj"]
+
+[ext_resource type="Script" uid="uid://dg7e7q76dpxbc" path="res://testing/3d/character_body_3d.gd" id="2_0u62g"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_0u62g"]
+sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
+ground_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
+
+[sub_resource type="Sky" id="Sky_5wwpm"]
+sky_material = SubResource("ProceduralSkyMaterial_0u62g")
+
+[sub_resource type="Environment" id="Environment_j82hd"]
+background_mode = 2
+sky = SubResource("Sky_5wwpm")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_o7e36"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_l5klb"]
+noise = SubResource("FastNoiseLite_o7e36")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v73ww"]
+albedo_texture = SubResource("NoiseTexture2D_l5klb")
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_o7e36"]
+
+[node name="TestMap3D" type="Node3D"]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.866025, -0.433013, 0.25, 0, 0.5, 0.866025, -0.5, 0.75, -0.433013, 0, 0, 0)
+shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_j82hd")
+
+[node name="Floor" type="CSGBox3D" parent="."]
+use_collision = true
+size = Vector3(100, 0.001, 100)
+material = SubResource("StandardMaterial3D_v73ww")
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4364, -4)
+script = ExtResource("2_0u62g")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D"]
+shape = SubResource("CapsuleShape3D_o7e36")
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="CharacterBody3D"]
